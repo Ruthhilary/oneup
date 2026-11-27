@@ -1,150 +1,427 @@
+# OneUp 🚘
+### Rethinking how cities move. One ride at a time.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ff3255ef-8a99-4e22-bb6f-a76640b693b9" alt="OneUp platform preview" width="100%" />
+</p>
 
-# OneUp
-<img width="1349" height="752" alt="Screenshot 2026-11-27 at 11 48 31" src="https://github.com/user-attachments/assets/ff3255ef-8a99-4e22-bb6f-a76640b693b9" />
+<p align="center">
+  <strong>Predictable rides. Better driver earnings. No surge pricing.</strong>
+</p>
 
-A subscription ride service for Lagos (and, next, other African cities). Members pay one monthly bill and ride on distance credits — no surge, flat fares, inspected cars from 2018 or newer, and drivers who earn more and steadier.
+<p align="center">
+  <a href="#-the-idea">The Idea</a> ·
+  <a href="#-how-it-works">How It Works</a> ·
+  <a href="#-membership-plans">Pricing</a> ·
+  <a href="#-technology">Technology</a> ·
+  <a href="#-getting-started">Get Started</a>
+</p>
 
-This is a working prototype: a marketing landing page, a sign‑in / create‑account flow, and two app dashboards — one for **riders**, one for **drivers** — backed by a small **Node server** that persists accounts, driver qualification status, and trips to a local SQLite database. Pricing research is behind the "Business case" link in the footer.
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Working%20Prototype-blue" alt="Working Prototype" />
+  <img src="https://img.shields.io/badge/Runtime-Node.js%2024%2B-green" alt="Node.js 24+" />
+  <img src="https://img.shields.io/badge/Database-SQLite-lightgrey" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Market-Lagos%2C%20Nigeria-orange" alt="Lagos Nigeria" />
+</p>
 
-Unlike traditional ride-hailing platforms that charge drivers a commission on every trip, OneUp uses a fixed monthly membership model. Drivers pay a subscription fee based on how many kilometres they want to drive, allowing them to keep 100% of their fares.
-How it works
-- Drivers use their own cars, which must be 2018 or newer.
-- Drivers choose a monthly membership plan based on their driving needs.
-- Passengers book rides through the platform.
-- Drivers keep all their fares, with no commission or surge pricing.
+---
 
+## 🌍 The idea
 
-<img width="1352" height="754" alt="Screenshot 2026-11-27 at 11 49 24" src="https://github.com/user-attachments/assets/8e6cdfe8-4798-46a9-9a76-9f9dc329be15" />
+Getting around a city should not mean unpredictable fares, rising prices during busy periods, or drivers losing a percentage of every journey.
 
+**OneUp is a subscription-based mobility platform designed to make everyday transportation more predictable and driver earnings more sustainable.**
 
-**Payments, maps and verification are fully built in** — they switch on automatically when you add the matching API keys (see *Going fully live* below). Until then the app runs in a safe fallback: plan changes are instant (no charge), ride distance uses a fixed estimate, and accounts skip verification.
+Starting in Lagos, Nigeria, OneUp introduces a different approach to ride-hailing: passengers access monthly ride-distance credits, while drivers operate through a membership model instead of surrendering a commission on every trip.
 
-## Run it on localhost
+The goal is simple:
 
-You need **Node 24 or newer** (for the stable built‑in SQLite module; 22 works with `node --experimental-sqlite server.js`). No `npm install` — the server uses only Node built‑ins.
+- **For passengers:** predictable monthly transportation costs without surge pricing.
+- **For drivers:** 100% of their fares, with a more consistent earning structure.
+- **For cities:** a more sustainable mobility model that prioritises efficient vehicles and concentrated operations.
+
+OneUp is being developed with Lagos in mind, with the ambition to expand into other African cities.
+
+## 💡 The problem we're solving
+
+Traditional ride-hailing platforms create challenges on both sides of the journey.
+
+| For passengers | For drivers |
+|---|---|
+| Surge pricing makes fares unpredictable | Commission reduces earnings |
+| Transport costs fluctuate | Fuel costs eat into income |
+| Regular journeys become expensive | Earnings depend on trip volume |
+| No predictable monthly transport budget | Drivers carry vehicle operating costs |
+
+**OneUp approaches the problem differently.**
+
+Rather than charging a commission on every journey, the platform is built around recurring membership and distance-based ride credits.
+
+## 🚀 How OneUp works
+
+OneUp connects two sides of the platform: riders and independent drivers.
+
+### 01. Riders
+
+1. Create an account and choose a monthly ride-credit plan.
+2. Receive a kilometre allowance for the billing period.
+3. Book journeys through the platform.
+4. Track remaining credits, trips and account activity.
+5. Manage or change their plan.
+
+### 02. Drivers
+
+1. Register using their own vehicle.
+2. Choose a driver membership based on their driving needs.
+3. Complete the vehicle and driver qualification process.
+4. Wait for administrative approval.
+5. Access jobs and manage trips through the driver dashboard.
+
+### 03. A different driver model
+
+OneUp is designed around a zero-commission approach.
+
+Drivers keep 100% of their fares rather than paying a percentage of every completed journey to the platform.
+
+The model also considers fuel costs, vehicle efficiency and maintenance when calculating driver earnings.
+
+---
+
+## 📱 The platform
+
+OneUp is not just a landing page. The current prototype includes separate experiences for riders, drivers and administrators.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8e6cdfe8-4798-46a9-9a76-9f9dc329be15" alt="OneUp application interface" width="100%" />
+</p>
+
+### Rider dashboard
+
+A dedicated dashboard for managing the passenger experience.
+
+- Monthly kilometre credits and usage.
+- Account balance and plan information.
+- Ride booking and trip progression.
+- Trip history.
+- Membership management.
+- Account settings.
+
+### Driver dashboard
+
+A separate interface built around the driver's daily operations.
+
+- Earnings and performance overview.
+- Online availability and job management.
+- Trip history.
+- Vehicle information.
+- Driver qualification status.
+- Payout account information.
+
+### Driver verification
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6ade0894-2462-4e15-b388-abc6a1a7e805" alt="OneUp driver qualification process" width="100%" />
+</p>
+
+Safety and vehicle standards are central to the OneUp model.
+
+Every driver must pass a four-stage qualification process:
+
+| Stage | Requirement |
+|---|---|
+| 01 | Vehicle must be 2018 or newer |
+| 02 | Driving licence and vehicle documentation |
+| 03 | Vehicle safety and condition inspection |
+| 04 | Identity and driving-history background check |
+
+Once all four stages are complete, the application is submitted for administrative review.
+
+Drivers cannot access jobs until an administrator approves their application. The backend enforces this requirement rather than relying solely on the interface.
+
+### Administrative dashboard
+
+The platform also includes an administrative approval workflow.
+
+Administrators can:
+
+- View driver applications.
+- Review qualification progress.
+- Approve or reject applications.
+- Provide rejection reasons.
+- Trigger driver payouts.
+
+---
+
+## 💳 Membership plans
+
+OneUp uses monthly distance credits to make transportation costs more predictable.
+
+| Plan | Monthly price | Distance credits |
+|:---|---:|---:|
+| Starter | ₦20,000 | 120 km |
+| Lite | ₦57,000 | 350 km |
+| Commuter | ₦112,000 | 700 km |
+| Pro | ₦224,000 | 1,400 km |
+| Max | ₦310,000 | 2,000 km |
+
+<sub>International currency equivalents are indicative conversions and may change with exchange rates.</sub>
+
+### Designed around real journeys
+
+The plans are sized around regular Lagos commuting patterns.
+
+- **Starter:** smaller, occasional journeys.
+- **Lite:** regular local transportation.
+- **Commuter:** frequent everyday travel.
+- **Pro:** higher-distance monthly usage.
+- **Max:** extensive monthly travel.
+
+The pricing model is designed to remain commercially viable even when members use their full kilometre allowance.
+
+There is also an automatic upgrade mechanism when a member exhausts their allowance, rather than a sudden penalty for exceeding their plan.
+
+---
+
+## 📊 Driver economics
+
+A mobility platform needs to work for the people providing the journeys, not just the passengers.
+
+OneUp's driver payment model considers the actual cost of operating a vehicle.
+
+Fuel, maintenance and vehicle efficiency all influence what a driver takes home.
+
+### Vehicle cost comparison
+
+| Vehicle type | OneUp pays/km | Fuel/km | Maintenance/km | Driver take-home/km |
+|:---|---:|---:|---:|---:|
+| Hybrid | ₦143 | ₦70 | ₦18 | **+₦55** |
+| CNG | ₦120 | ₦45 | ₦18 | **+₦57** |
+| Petrol | ₦170 | ₦153 | ₦18 | **−₦1** |
+
+### Why vehicle efficiency matters
+
+OneUp prioritises efficient vehicles because fuel is one of the biggest operating costs for drivers in Lagos.
+
+The model is designed to:
+
+- Give efficient vehicles priority.
+- Account for fuel expenditure.
+- Include maintenance costs in the payment model.
+- Provide a minimum per-trip payment floor.
+- Support weekly earnings floors and tier bonuses.
+
+The long-term objective is to make driving economically worthwhile, rather than simply increasing the number of trips a driver completes.
+
+<sub>These are internal 2026 model estimates, not guaranteed driver earnings. Actual economics require validation through a live pilot.</sub>
+
+---
+
+## 🧠 What makes OneUp different?
+
+| Traditional ride-hailing | OneUp's approach |
+|---|---|
+| Commission on each trip | 0% driver commission |
+| Surge pricing | No surge pricing |
+| Variable passenger costs | Monthly distance credits |
+| Driver earnings reduced by platform commission | Drivers keep their fares |
+| Vehicle efficiency not central to the model | Efficient vehicles prioritised |
+| Pay per journey | Subscription-based mobility model |
+
+OneUp's advantage is not simply a different way to book a car. It is a different economic structure for the relationship between passengers, drivers and the platform.
+
+---
+
+## 🛠️ Technology
+
+The current prototype is intentionally lightweight, with no frontend framework or external package dependencies.
+
+| Layer | Technology | Purpose |
+|---|---|---|
+| Frontend | HTML5 | Application structure |
+| Styling | CSS3 | Responsive interface and themes |
+| Client-side logic | Vanilla JavaScript | Navigation, authentication and dashboards |
+| Backend | Node.js | HTTP server and JSON API |
+| Database | SQLite | Persistent accounts, qualification records and trips |
+| Security | Node.js Crypto | Password and session-related cryptographic operations |
+
+### Architecture
+
+```text
+                 ONEUP PLATFORM
+                       |
+             +---------+---------+
+             |                   |
+          RIDERS               DRIVERS
+             |                   |
+       Rider Dashboard     Driver Dashboard
+             |                   |
+             +---------+---------+
+                       |
+                 Node.js Server
+                       |
+                 JSON REST API
+                       |
+                  SQLite DB
+                       |
+              ADMIN APPROVAL
+```
+
+### Project structure
+
+```text
+oneup/
+│
+├── index.html       # Landing page, authentication and dashboards
+├── styles.css       # Application styling and themes
+├── app.js           # Frontend logic and API communication
+├── server.js        # Node.js server, API and admin operations
+├── oneup.db         # Runtime SQLite database (generated)
+│
+└── README.md
+```
+
+### API overview
+
+The backend exposes JSON endpoints for authentication, account management, qualification, trips and administration.
+
+| Method | Endpoint | Purpose |
+|:---|:---|:---|
+| POST | `/api/signup` | Create a rider or driver account |
+| POST | `/api/login` | Authenticate an account |
+| GET | `/api/me` | Retrieve the current account |
+| POST | `/api/plan` | Update a rider's plan |
+| POST | `/api/qualification` | Submit driver qualification information |
+| GET | `/api/trips` | Retrieve account trip history |
+| POST | `/api/trips` | Record a trip |
+| POST | `/api/admin/login` | Authenticate an administrator |
+| GET | `/api/admin/drivers` | Retrieve driver applications |
+| POST | `/api/admin/decision` | Approve or reject a driver |
+
+### Access control
+
+The platform separates rider, driver and administrator permissions.
+
+- Riders can access their own accounts and trips.
+- Drivers can manage their own qualification and jobs.
+- Administrators have separate permissions for reviewing applications and managing driver approvals.
+
+Protected endpoints enforce role checks, and sessions expire automatically.
+
+---
+
+## ⚙️ Getting started
+
+Want to explore the current prototype locally?
+
+### Requirements
+
+- Node.js 24 or newer.
+- A modern web browser.
+- Git.
+
+No `npm install` is required. The server uses Node.js built-in modules.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Ruthhilary/oneup.git
+```
+
+### 2. Enter the project directory
 
 ```bash
 cd oneup
-node server.js       # or: npm start
-```
-Then open <http://localhost:3000>. The server serves the site **and** the API, and creates the database on first run. Set a different port with `PORT=4000 node server.js`.
-
-Make your first approved driver: sign up as a driver → finish the 4 qualification steps → open **Admin** (footer, key `oneup-admin`) → **Approve**. To reset all data, stop the server and delete `oneup.db`.
-
-
-
-
-## What's inside
-
-| Flow | What it shows |
-|------|---------------|
-| **Landing page** | Hero, why OneUp, how it works, the apps, plans & pricing, drive-with-OneUp, footer |
-| **Sign in / Create account** | Choose Rider or Driver, then the platform |
-| **Rider dashboard** | Bottom-tab app: Home (live credits, bill, usage) · Book (book → match → ride → rate) · Trips · Plan (switch) · Account |
-| **Driver dashboard** | Bottom-tab app: Home (earnings, floor, tier) · Jobs (go online → accept → trip → payout) · Trips · Vehicle · Account |
-| **Driver qualification** | A 4-step gate every new driver must clear: **vehicle 2018+** (older is rejected), **documents**, **inspection**, **background check** — then the application is **submitted for admin review**. Jobs stay locked until an admin approves. |
-| **Admin** | Sign in with the admin key to see every driver application and **approve or reject** each one (with a reason). Approval is what unlocks a driver's jobs. |
-| **Business case** | Pricing research: rider savings, driver earnings, unit economics (footer link) |
-
-\
-The driver's app shows **"under review"** while pending (and polls for the decision), unlocks jobs on approval, or shows the rejection reason so they can fix and resubmit. The server enforces this: a driver stays unqualified — and `POST /api/trips` returns 403 — until an admin approves.
-<img width="1351" height="691" alt="Screenshot 2026-11-27 at 11 53 55" src="https://github.com/user-attachments/assets/6ade0894-2462-4e15-b388-abc6a1a7e805" />
-### Driver qualification gate
-
-Drivers use **their own cars**, so before they can accept a single job they must pass:
-
-1. **Vehicle 2018+** — enter make, model and year. A 2017-or-older car is refused and can't continue.
-2. **Documents** — driver's licence, vehicle registration, insurance, roadworthiness certificate, proof the car is theirs.
-3. **Inspection** — book and pass a safety & condition check.
-4. **Background check** — identity and driving-history verification.
-
-Only when all four are verified do the **Jobs** and **Trips** tabs unlock, and the driver sees a clear "you're cleared to drive" confirmation before taking work. (Sign in as a driver to see an already-qualified account; create a new driver account to walk the funnel.)
-
-## Access control (who can do what)
-
-Three separate, enforced tiers — a token for one can never act as another:
-
-| Tier | Can do | Cannot do |
-|------|--------|-----------|
-| **Rider** | Own account, choose/pay for plans, book + view own trips | Any driver route (qualify, shifts, payouts) or admin route |
-| **Driver** | Own account, qualification, shifts & dispatch, payout account, own jobs | Rider plan/payment routes, admin routes |
-| **Admin** | Approve/reject drivers, trigger driver payouts | Nothing rider/driver‑specific; uses a **separate admin token** (never a user token) |
-
-Every protected endpoint checks the caller's role (`403` otherwise). Sessions expire — **30 days** for riders/drivers, **1 day** for admin — and **Log out** deletes the session server‑side. The admin key is required (and the server refuses to start in production if it's left at the default).
-<img width="1365" height="749" alt="Screenshot 2026-11-27 at 11 49 56" src="https://github.com/user-attachments/assets/ffac9596-2a79-4945-bc84-faf145ba883e" />
-
-### Monthly Membership Plans
-
-| Plan | Price (NGN) | Price (USD) | Price (GBP) | Credits | Effective Rate (NGN/km) | vs. ₦230 Peak |
-|:-----|------------:|------------:|------------:|--------:|-------------------------:|--------------:|
-| Starter | ₦20,000 | $14.72 | £11.20 | 120 km | ₦167/km | ~27% under |
-| Lite | ₦57,000 | $41.96 | £31.91 | 350 km | ₦163/km | ~29% under |
-| Commuter | ₦112,000 | $82.44 | £62.71 | 700 km | ₦160/km | ~30% under |
-| Pro | ₦224,000 | $164.88 | £125.42 | 1,400 km | ₦160/km | ~30% under |
-| Max | ₦310,000 | $228.18 | £173.57 | 2,000 km | ₦155/km | ~33% under |
-
-Km buckets are sized to **real Lagos commutes** — Pro covers ~54 km/day, Max ~70 km/day — so a monthly plan no longer runs out mid-month. Every plan is profitable **even if the member uses all their kilometres** (Max ≈ 8%, Pro ≈ 11% gross at 100% use), so breakage is upside rather than survival. There is **no overflow cliff**: a member who uses up their plan is **auto-upgraded** to the tier that covers them for that cycle (never a penalty), and past Max, extra km bill at Max's own ₦155/km.
-
-Drivers are paid at **0% commission** (Bolt takes 25%, so at the same fare the OneUp driver keeps more) with a **₦700 per-trip floor**, a guaranteed weekly floor and tier bonuses. Pay is **fuel-aware**, and **efficient vehicles get priority**, because Lagos petrol (~₦1,380/l ≈ ₦153/km) would otherwise sink a driver:
-
-### Cost Breakdown
-
-| Vehicle Type | OneUp Pays (₦/km) | Fuel (₦/km) | Maintenance (₦/km) | Driver Take-Home (₦/km) |
-|:-------------|------------------:|------------:|--------------------:|------------------------:|
-| Hybrid (Priority) | ₦143 | ₦70 | ₦18 | **+₦55** |
-| CNG (Where Available) | ₦120 | ₦45 | ₦18 | **+₦57** |
-| Thirsty Petrol | ₦170 | ₦153 | ₦18 | **−₦1** |
-
-### International Comparison
-
-| Vehicle Type | OneUp Pays (USD/km) | OneUp Pays (GBP/km) | Driver Take-Home (USD/km) | Driver Take-Home (GBP/km) |
-|:-------------|-------------------:|-------------------:|--------------------------:|--------------------------:|
-| Hybrid (Priority) | $0.105 | £0.080 | **+$0.040** | **+£0.031** |
-| CNG (Where Available) | $0.088 | £0.067 | **+$0.042** | **+£0.032** |
-| Thirsty Petrol | $0.125 | £0.095 | **−$0.001** | **−£0.001** |
-
-
-The fleet is **efficient/hybrid-first**. A hybrid runs on ordinary petrol (no special refuelling) but roughly halves fuel, so a hybrid driver clears a real wage on a fare that only matches Bolt's sticker. Thirsty-petrol drivers get a higher interim rate (never underwater) and are steered to an efficient car. Each driver sees their real take-home per km in the app's Vehicle tab.
-
-OneUp's margin comes from subscription breakage, plan mix, and profitable overflow. The app also **nudges riders onto the right-size plan** — up if they use 90%+, down if they use ≤35%. **Launch is concentrated** in one dense zone and expands only when the numbers work — density means less empty driving, which lifts driver take-home on the same fuel. Figures are 2026 estimates — validate with a pilot.
-
-## Tech
-
-Vanilla HTML/CSS/JS front end + a zero‑dependency Node backend. No build step, no frameworks, no `node_modules`.
-
-```
-index.html   markup: landing, auth, phone app shell + all dashboard views
-styles.css   all styling (clean, minimal, theme-aware light/dark)
-app.js       front end: routing, auth, dashboards, flows — calls the API
-server.js    Node backend (http + node:sqlite + node:crypto): serves site + JSON API + admin
-oneup.db     SQLite database, created at runtime (gitignored)
 ```
 
-### API
+### 3. Start the server
 
-All JSON. Auth via `Authorization: Bearer <token>` (token stored client‑side after signup/login).
+```bash
+node server.js
+```
 
-| Method & path | Purpose |
+Alternatively:
+
+```bash
+npm start
+```
+
+### 4. Open the application
+
+Visit:
+
+```text
+http://localhost:3000
+```
+
+The Node.js server serves both the frontend and backend API. The SQLite database is created automatically on first run.
+
+### 5. Explore the driver approval flow
+
+1. Create a driver account.
+2. Complete the four qualification stages.
+3. Open the Admin section in the footer.
+4. Authenticate using the configured admin key.
+5. Approve the driver application.
+
+Once approved, the driver's jobs become accessible.
+
+**Note:** This is a working prototype, not a production-ready ride-hailing service. The current fallback mode does not process live payments, provide live mapping or perform external identity verification. These integrations require the appropriate services and API credentials. Configure a secure administrator key before deployment.
+
+---
+
+## 🔭 Roadmap
+
+OneUp is being developed with the ambition of moving from a working prototype to a fully operational mobility platform.
+
+| Area | Direction |
 |---|---|
-| `POST /api/signup` | Create account `{role,name,email,password,plan?}` → `{token,user}` |
-| `POST /api/login` | Sign in `{role,email,password}` → `{token,user}` |
-| `GET /api/me` | Current user |
-| `POST /api/plan` | Rider: change plan `{plan}` |
-| `POST /api/qualification` | Driver: `{action:'vehicle'|'doc'|'inspection'|'background'|'submit', ...}` (2018+ enforced server‑side; `submit` → pending review) |
-| `GET /api/trips` | List the user's trips |
-| `POST /api/trips` | Record a trip `{from,to,km}` — updates rider credits or driver earnings (driver must be approved) |
-| `POST /api/admin/login` | `{key}` → admin token |
-| `GET /api/admin/drivers` | Admin: list all driver applications |
-| `POST /api/admin/decision` | Admin: `{id, decision:'approve'|'reject', reason?}` |
+| Payments | Integrate payment processing and recurring subscriptions |
+| Maps | Live location, routes and distance calculation |
+| Driver matching | Real-time rider-to-driver dispatch |
+| Verification | External identity and vehicle verification |
+| Mobile applications | Dedicated rider and driver mobile apps |
+| Operations | Pilot launch in a concentrated Lagos zone |
+| Expansion | Explore additional African cities |
 
-Data persists across refreshes and restarts. Qualification can't be faked: the server rejects a pre‑2018 vehicle and won't mark a driver qualified until all four checks are stored.
+The priority is to validate the economics and operational model in one dense launch area before expanding.
 
-## Structure of a real build (next step)
+---
 
-This prototype is the front end. A production version would add:
-- A backend/API (accounts, plans, credits, trips, payments)
-- Driver matching and live location
-- Payment rails (cards, bank transfer, mobile money)
-- Separate rider and driver native apps (e.g. React Native)
-<img width="1258" height="592" alt="Screenshot 2026-11-27 at 11 55 30" src="https://github.com/user-attachments/assets/b10f829d-10d9-4d49-b2bb-36298dd2ad43" />
+## 🌱 The bigger vision
+
+Lagos is the starting point, not the limit.
+
+Across African cities, millions of people depend on daily transportation, while independent drivers face rising operating costs and unpredictable income.
+
+OneUp aims to build a mobility model where the economics work better for both sides of the journey.
+
+**Better journeys for passengers. Better economics for drivers. A better way to move.**
+
+---
+
+## 🤝 Contributing
+
+OneUp is an evolving project. Suggestions, feedback and ideas around mobility, transportation economics, driver operations and technology are welcome.
+
+If you would like to contribute:
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Make your changes.
+4. Submit a pull request.
+
+---
+
+## 👩🏽‍💻 About the project
+
+**OneUp** is an independent mobility startup project founded and developed by Ruth Hilary Aka-Adou.
+
+Built with a focus on technology, transportation economics and improving the experience of both passengers and independent drivers.
+
+<p align="center">
+  <strong>ONEUP</strong><br/>
+  <em>Move differently.</em>
+  <br/><br/>
+  <a href="https://github.com/Ruthhilary/oneup">GitHub Repository</a>
+</p>
+
