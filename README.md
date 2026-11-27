@@ -32,36 +32,8 @@ Then open <http://localhost:3000>. The server serves the site **and** the API, a
 
 Make your first approved driver: sign up as a driver → finish the 4 qualification steps → open **Admin** (footer, key `oneup-admin`) → **Approve**. To reset all data, stop the server and delete `oneup.db`.
 
-## Deploy it live (so real people can use it)
 
-The repo is ready to deploy to **[Render](https://render.com)** straight from GitHub:
 
-1. Push this repo to GitHub (it already is).
-2. On Render: **New + → Blueprint →** pick this repo. It reads `render.yaml` and sets everything up.
-3. Render generates a strong `ADMIN_KEY` for you (see it under the service's **Environment**). The included **1 GB disk** keeps accounts and trips across restarts (needs the paid *starter* instance; the free one works to try it but resets data on each deploy).
-4. You get a public `https://oneup.onrender.com`‑style URL. Share it — riders and drivers can sign up and use it.
-
-Configuration is all via environment variables: `PORT`, `ADMIN_KEY` (required in production — the server refuses to start with the default), and `DB_PATH` (set to `/data/oneup.db` for the persistent disk). Security headers and a production guard are built in.
-
-## Going fully live (add your keys)
-
-Everything below is already coded — set these environment variables (in Render → your service → **Environment**) and the feature turns on. Leave one blank and that feature stays in fallback.
-
-| Feature | Env vars | Where to get it |
-|---------|----------|-----------------|
-| **Payments** — rider subscriptions (Paystack Checkout) + driver payouts (Paystack Transfers) | `PAYSTACK_SECRET_KEY`, `PAYSTACK_PUBLIC_KEY` | [paystack.com](https://paystack.com) → Settings → API Keys. Payouts also need Transfers enabled (business verification) and a funded balance. |
-| **Maps** — real pickup→destination distance + "use my location" | `GOOGLE_MAPS_SERVER_KEY` (Distance Matrix API), `GOOGLE_MAPS_BROWSER_KEY` (Maps JavaScript + Places, restricted to your domain) | [console.cloud.google.com](https://console.cloud.google.com) → enable *Distance Matrix API*, *Maps JavaScript API*, *Places API*; create two keys. |
-| **Email** — account verification + password reset | `RESEND_API_KEY`, `MAIL_FROM` (e.g. `OneUp <noreply@yourdomain>`) | [resend.com](https://resend.com) (free tier). Verify your sending domain for best delivery. |
-| **SMS** (optional) — phone verification | `TERMII_API_KEY`, `TERMII_SENDER` | [termii.com](https://termii.com) — Nigerian SMS provider. |
-| App URL (for payment return + reset links) | `APP_URL` (e.g. `https://oneup.onrender.com`) | your deployed Render URL |
-
-After deploy, set the Paystack **webhook** URL to `https://<your-app>/api/paystack/webhook` (Paystack dashboard → Settings → API Keys & Webhooks) so payments confirm even if the rider closes the tab.
-
-Check what's live anytime: `GET /api/config` returns which features are on.
-
-## Still needed for a true public launch (not code)
-
-A **Lagos e‑hailing operator licence** (~₦8m + renewal), **comprehensive insurance**, **business registration (CAC)**, NDPR data‑protection registration, and a **background‑check provider** for drivers. These are legal/operational, not technical.
 
 ## What's inside
 
@@ -75,14 +47,7 @@ A **Lagos e‑hailing operator licence** (~₦8m + renewal), **comprehensive ins
 | **Admin** | Sign in with the admin key to see every driver application and **approve or reject** each one (with a reason). Approval is what unlocks a driver's jobs. |
 | **Business case** | Pricing research: rider savings, driver earnings, unit economics (footer link) |
 
-### Admin approval
-
-Submitting qualification no longer auto-approves a driver — it sends the application to a human admin.
-
-1. On the landing page, click **Admin** in the footer (or go to the site and open the admin link).
-2. Enter the admin key. Default is **`oneup-admin`** — change it with the `ADMIN_KEY` env var: `ADMIN_KEY=secret node server.js`.
-3. You'll see each driver's vehicle (with a 2018+ check), document count, inspection and background status, and when they applied. Click **Approve** or **Reject** (with a reason).
-
+\
 The driver's app shows **"under review"** while pending (and polls for the decision), unlocks jobs on approval, or shows the rejection reason so they can fix and resubmit. The server enforces this: a driver stays unqualified — and `POST /api/trips` returns 403 — until an admin approves.
 <img width="1351" height="691" alt="Screenshot 2026-11-27 at 11 53 55" src="https://github.com/user-attachments/assets/6ade0894-2462-4e15-b388-abc6a1a7e805" />
 ### Driver qualification gate
