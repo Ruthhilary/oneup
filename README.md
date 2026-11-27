@@ -74,17 +74,15 @@ Three separate, enforced tiers — a token for one can never act as another:
 Every protected endpoint checks the caller's role (`403` otherwise). Sessions expire — **30 days** for riders/drivers, **1 day** for admin — and **Log out** deletes the session server‑side. The admin key is required (and the server refuses to start in production if it's left at the default).
 <img width="1365" height="749" alt="Screenshot 2026-11-27 at 11 49 56" src="https://github.com/user-attachments/assets/ffac9596-2a79-4945-bc84-faf145ba883e" />
 
-## Pricing model (Lagos, ₦)
+### Monthly Membership Plans
 
-Positioning: **one flat rate that never surges** — priced around Bolt's ₦160/km sticker, so riders pay ~30% less than the ₦230/km peak fares that hit exactly when they travel.
-
-| Plan | Price / mo | Credits | Effective | vs ₦230 peak |
-|------|-----------|---------|-----------|--------------|
-| Starter | ₦20,000 | 120 km | ₦167/km | ~27% under |
-| Lite | ₦57,000 | 350 km | ₦163/km | ~29% under |
-| Commuter | ₦112,000 | 700 km | ₦160/km | ~30% under |
-| Pro | ₦224,000 | 1,400 km | ₦160/km | ~30% under |
-| Max | ₦310,000 | 2,000 km | ₦155/km | ~33% under |
+| Plan | Price (NGN) | Price (USD) | Price (GBP) | Credits | Effective Rate (NGN/km) | vs. ₦230 Peak |
+|:-----|------------:|------------:|------------:|--------:|-------------------------:|--------------:|
+| Starter | ₦20,000 | $14.72 | £11.20 | 120 km | ₦167/km | ~27% under |
+| Lite | ₦57,000 | $41.96 | £31.91 | 350 km | ₦163/km | ~29% under |
+| Commuter | ₦112,000 | $82.44 | £62.71 | 700 km | ₦160/km | ~30% under |
+| Pro | ₦224,000 | $164.88 | £125.42 | 1,400 km | ₦160/km | ~30% under |
+| Max | ₦310,000 | $228.18 | £173.57 | 2,000 km | ₦155/km | ~33% under |
 
 Km buckets are sized to **real Lagos commutes** — Pro covers ~54 km/day, Max ~70 km/day — so a monthly plan no longer runs out mid-month. Every plan is profitable **even if the member uses all their kilometres** (Max ≈ 8%, Pro ≈ 11% gross at 100% use), so breakage is upside rather than survival. There is **no overflow cliff**: a member who uses up their plan is **auto-upgraded** to the tier that covers them for that cycle (never a penalty), and past Max, extra km bill at Max's own ₦155/km.
 
