@@ -1,4 +1,5 @@
 # OneUp
+<img width="1349" height="752" alt="Screenshot 2026-11-27 at 11 48 31" src="https://github.com/user-attachments/assets/ff3255ef-8a99-4e22-bb6f-a76640b693b9" />
 
 A subscription ride service for Lagos (and, next, other African cities). Members pay one monthly bill and ride on distance credits — no surge, flat fares, inspected cars from 2018 or newer, and drivers who earn more and steadier.
 
@@ -10,7 +11,11 @@ How it works
 - Drivers choose a monthly membership plan based on their driving needs.
 - Passengers book rides through the platform.
 - Drivers keep all their fares, with no commission or surge pricing.
-<img width="1349" height="752" alt="Screenshot 2026-11-27 at 11 48 31" src="https://github.com/user-attachments/assets/ff3255ef-8a99-4e22-bb6f-a76640b693b9" />
+-
+- <img width="1365" height="749" alt="Screenshot 2026-11-27 at 11 49 56" src="https://github.com/user-attachments/assets/ffac9596-2a79-4945-bc84-faf145ba883e" />
+
+<img width="1352" height="754" alt="Screenshot 2026-11-27 at 11 49 24" src="https://github.com/user-attachments/assets/8e6cdfe8-4798-46a9-9a76-9f9dc329be15" />
+
 
 **Payments, maps and verification are fully built in** — they switch on automatically when you add the matching API keys (see *Going fully live* below). Until then the app runs in a safe fallback: plan changes are instant (no charge), ride distance uses a fixed estimate, and accounts skip verification.
 
