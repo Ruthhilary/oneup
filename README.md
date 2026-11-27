@@ -12,7 +12,6 @@ How it works
 - Passengers book rides through the platform.
 - Drivers keep all their fares, with no commission or surge pricing.
 -
-- <img width="1365" height="749" alt="Screenshot 2026-11-27 at 11 49 56" src="https://github.com/user-attachments/assets/ffac9596-2a79-4945-bc84-faf145ba883e" />
 
 <img width="1352" height="754" alt="Screenshot 2026-11-27 at 11 49 24" src="https://github.com/user-attachments/assets/8e6cdfe8-4798-46a9-9a76-9f9dc329be15" />
 
@@ -106,6 +105,7 @@ Three separate, enforced tiers — a token for one can never act as another:
 | **Admin** | Approve/reject drivers, trigger driver payouts | Nothing rider/driver‑specific; uses a **separate admin token** (never a user token) |
 
 Every protected endpoint checks the caller's role (`403` otherwise). Sessions expire — **30 days** for riders/drivers, **1 day** for admin — and **Log out** deletes the session server‑side. The admin key is required (and the server refuses to start in production if it's left at the default).
+<img width="1365" height="749" alt="Screenshot 2026-11-27 at 11 49 56" src="https://github.com/user-attachments/assets/ffac9596-2a79-4945-bc84-faf145ba883e" />
 
 ## Pricing model (Lagos, ₦)
 
