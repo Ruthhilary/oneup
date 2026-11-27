@@ -1,4 +1,5 @@
 
+
 # OneUp
 <img width="1349" height="752" alt="Screenshot 2026-11-27 at 11 48 31" src="https://github.com/user-attachments/assets/ff3255ef-8a99-4e22-bb6f-a76640b693b9" />
 
@@ -133,7 +134,7 @@ Drivers are paid at **0% commission** (Bolt takes 25%, so at the same fare the O
 The fleet is **efficient/hybrid-first**. A hybrid runs on ordinary petrol (no special refuelling) but roughly halves fuel, so a hybrid driver clears a real wage on a fare that only matches Bolt's sticker. Thirsty-petrol drivers get a higher interim rate (never underwater) and are steered to an efficient car. Each driver sees their real take-home per km in the app's Vehicle tab.
 
 OneUp's margin comes from subscription breakage, plan mix, and profitable overflow. The app also **nudges riders onto the right-size plan** — up if they use 90%+, down if they use ≤35%. **Launch is concentrated** in one dense zone and expands only when the numbers work — density means less empty driving, which lifts driver take-home on the same fuel. Figures are 2026 estimates — validate with a pilot.
-
+<img width="1258" height="592" alt="Screenshot 2026-11-27 at 11 55 30" src="https://github.com/user-attachments/assets/b10f829d-10d9-4d49-b2bb-36298dd2ad43" />
 ## Tech
 
 Vanilla HTML/CSS/JS front end + a zero‑dependency Node backend. No build step, no frameworks, no `node_modules`.
