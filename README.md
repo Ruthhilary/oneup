@@ -10,6 +10,7 @@ How it works
 - Drivers choose a monthly membership plan based on their driving needs.
 - Passengers book rides through the platform.
 - Drivers keep all their fares, with no commission or surge pricing.
+<img width="1349" height="752" alt="Screenshot 2026-11-27 at 11 48 31" src="https://github.com/user-attachments/assets/ff3255ef-8a99-4e22-bb6f-a76640b693b9" />
 
 **Payments, maps and verification are fully built in** — they switch on automatically when you add the matching API keys (see *Going fully live* below). Until then the app runs in a safe fallback: plan changes are instant (no charge), ride distance uses a fixed estimate, and accounts skip verification.
 
