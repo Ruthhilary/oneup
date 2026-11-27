@@ -1,3 +1,4 @@
+<img width="1351" height="691" alt="Screenshot 2026-11-27 at 11 53 55" src="https://github.com/user-attachments/assets/6ade0894-2462-4e15-b388-abc6a1a7e805" />
 # OneUp
 <img width="1349" height="752" alt="Screenshot 2026-11-27 at 11 48 31" src="https://github.com/user-attachments/assets/ff3255ef-8a99-4e22-bb6f-a76640b693b9" />
 
