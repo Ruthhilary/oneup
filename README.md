@@ -88,11 +88,22 @@ Km buckets are sized to **real Lagos commutes** — Pro covers ~54 km/day, Max ~
 
 Drivers are paid at **0% commission** (Bolt takes 25%, so at the same fare the OneUp driver keeps more) with a **₦700 per-trip floor**, a guaranteed weekly floor and tier bonuses. Pay is **fuel-aware**, and **efficient vehicles get priority**, because Lagos petrol (~₦1,380/l ≈ ₦153/km) would otherwise sink a driver:
 
-| Fuel | OneUp pays | Fuel/km | Maint. | Driver take-home |
-|------|-----------|---------|--------|------------------|
-| Hybrid (priority) | ₦143/km | ₦70 | ₦18 | **+₦55/km** |
-| CNG (where refuelling exists) | ₦120/km | ₦45 | ₦18 | +₦57/km |
-| Thirsty petrol | ₦170/km | ₦153 | ₦18 | −₦1/km |
+### Cost Breakdown
+
+| Vehicle Type | OneUp Pays (₦/km) | Fuel (₦/km) | Maintenance (₦/km) | Driver Take-Home (₦/km) |
+|:-------------|------------------:|------------:|--------------------:|------------------------:|
+| Hybrid (Priority) | ₦143 | ₦70 | ₦18 | **+₦55** |
+| CNG (Where Available) | ₦120 | ₦45 | ₦18 | **+₦57** |
+| Thirsty Petrol | ₦170 | ₦153 | ₦18 | **−₦1** |
+
+### International Comparison
+
+| Vehicle Type | OneUp Pays (USD/km) | OneUp Pays (GBP/km) | Driver Take-Home (USD/km) | Driver Take-Home (GBP/km) |
+|:-------------|-------------------:|-------------------:|--------------------------:|--------------------------:|
+| Hybrid (Priority) | $0.105 | £0.080 | **+$0.040** | **+£0.031** |
+| CNG (Where Available) | $0.088 | £0.067 | **+$0.042** | **+£0.032** |
+| Thirsty Petrol | $0.125 | £0.095 | **−$0.001** | **−£0.001** |
+
 
 The fleet is **efficient/hybrid-first**. A hybrid runs on ordinary petrol (no special refuelling) but roughly halves fuel, so a hybrid driver clears a real wage on a fare that only matches Bolt's sticker. Thirsty-petrol drivers get a higher interim rate (never underwater) and are steered to an efficient car. Each driver sees their real take-home per km in the app's Vehicle tab.
 
