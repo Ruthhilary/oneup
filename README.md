@@ -13,7 +13,7 @@ How it works
 - Drivers choose a monthly membership plan based on their driving needs.
 - Passengers book rides through the platform.
 - Drivers keep all their fares, with no commission or surge pricing.
--
+
 
 <img width="1352" height="754" alt="Screenshot 2026-11-27 at 11 49 24" src="https://github.com/user-attachments/assets/8e6cdfe8-4798-46a9-9a76-9f9dc329be15" />
 
