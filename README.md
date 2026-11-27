@@ -26,7 +26,7 @@
 
 ---
 
-## 🌍 The idea
+##  The idea
 
 Getting around a city should not mean unpredictable fares, rising prices during busy periods, or drivers losing a percentage of every journey.
 
@@ -42,7 +42,7 @@ The goal is simple:
 
 OneUp is being developed with Lagos in mind, with the ambition to expand into other African cities.
 
-## 💡 The problem we're solving
+##  The problem we're solving
 
 Traditional ride-hailing platforms create challenges on both sides of the journey.
 
@@ -57,7 +57,7 @@ Traditional ride-hailing platforms create challenges on both sides of the journe
 
 Rather than charging a commission on every journey, the platform is built around recurring membership and distance-based ride credits.
 
-## 🚀 How OneUp works
+##  How OneUp works
 
 OneUp connects two sides of the platform: riders and independent drivers.
 
@@ -87,7 +87,7 @@ The model also considers fuel costs, vehicle efficiency and maintenance when cal
 
 ---
 
-## 📱 The platform
+##  The platform
 
 OneUp is not just a landing page. The current prototype includes separate experiences for riders, drivers and administrators.
 
@@ -152,7 +152,7 @@ Administrators can:
 
 ---
 
-## 💳 Membership plans
+##  Membership plans
 
 OneUp uses monthly distance credits to make transportation costs more predictable.
 
@@ -182,7 +182,7 @@ There is also an automatic upgrade mechanism when a member exhausts their allowa
 
 ---
 
-## 📊 Driver economics
+##  Driver economics
 
 A mobility platform needs to work for the people providing the journeys, not just the passengers.
 
@@ -216,7 +216,7 @@ The long-term objective is to make driving economically worthwhile, rather than 
 
 ---
 
-## 🧠 What makes OneUp different?
+##  What makes OneUp different?
 
 | Traditional ride-hailing | OneUp's approach |
 |---|---|
@@ -231,7 +231,7 @@ OneUp's advantage is not simply a different way to book a car. It is a different
 
 ---
 
-## 🛠️ Technology
+##  Technology
 
 The current prototype is intentionally lightweight, with no frontend framework or external package dependencies.
 
@@ -369,7 +369,7 @@ Once approved, the driver's jobs become accessible.
 
 ---
 
-## 🔭 Roadmap
+##  Roadmap
 
 OneUp is being developed with the ambition of moving from a working prototype to a fully operational mobility platform.
 
@@ -387,7 +387,7 @@ The priority is to validate the economics and operational model in one dense lau
 
 ---
 
-## 🌱 The bigger vision
+## The bigger vision
 
 Lagos is the starting point, not the limit.
 
@@ -399,7 +399,7 @@ OneUp aims to build a mobility model where the economics work better for both si
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 OneUp is an evolving project. Suggestions, feedback and ideas around mobility, transportation economics, driver operations and technology are welcome.
 
