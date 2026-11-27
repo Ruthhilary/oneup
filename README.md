@@ -1,4 +1,4 @@
-<img width="1351" height="691" alt="Screenshot 2026-11-27 at 11 53 55" src="https://github.com/user-attachments/assets/6ade0894-2462-4e15-b388-abc6a1a7e805" />
+
 # OneUp
 <img width="1349" height="752" alt="Screenshot 2026-11-27 at 11 48 31" src="https://github.com/user-attachments/assets/ff3255ef-8a99-4e22-bb6f-a76640b693b9" />
 
@@ -83,7 +83,7 @@ Submitting qualification no longer auto-approves a driver — it sends the appli
 3. You'll see each driver's vehicle (with a 2018+ check), document count, inspection and background status, and when they applied. Click **Approve** or **Reject** (with a reason).
 
 The driver's app shows **"under review"** while pending (and polls for the decision), unlocks jobs on approval, or shows the rejection reason so they can fix and resubmit. The server enforces this: a driver stays unqualified — and `POST /api/trips` returns 403 — until an admin approves.
-
+<img width="1351" height="691" alt="Screenshot 2026-11-27 at 11 53 55" src="https://github.com/user-attachments/assets/6ade0894-2462-4e15-b388-abc6a1a7e805" />
 ### Driver qualification gate
 
 Drivers use **their own cars**, so before they can accept a single job they must pass:
