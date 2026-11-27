@@ -4,7 +4,12 @@ A subscription ride service for Lagos (and, next, other African cities). Members
 
 This is a working prototype: a marketing landing page, a sign‑in / create‑account flow, and two app dashboards — one for **riders**, one for **drivers** — backed by a small **Node server** that persists accounts, driver qualification status, and trips to a local SQLite database. Pricing research is behind the "Business case" link in the footer.
 
-Accounts are **real**: you sign up with a name, email and password (hashed with scrypt). Sign‑in only logs into an existing account — it never auto‑creates one. New drivers start unqualified and must pass the four checks **and** be approved by an admin before they can take a job.
+Unlike traditional ride-hailing platforms that charge drivers a commission on every trip, OneUp uses a fixed monthly membership model. Drivers pay a subscription fee based on how many kilometres they want to drive, allowing them to keep 100% of their fares.
+How it works
+- Drivers use their own cars, which must be 2018 or newer.
+- Drivers choose a monthly membership plan based on their driving needs.
+- Passengers book rides through the platform.
+- Drivers keep all their fares, with no commission or surge pricing.
 
 **Payments, maps and verification are fully built in** — they switch on automatically when you add the matching API keys (see *Going fully live* below). Until then the app runs in a safe fallback: plan changes are instant (no charge), ride distance uses a fixed estimate, and accounts skip verification.
 
